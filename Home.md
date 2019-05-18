@@ -55,8 +55,8 @@
     -pairs=old-new ...
         Pairs of the old and new strings of filenames. Use this option
         for specifying your conventions on the fly.
-        For instance, the options -pairs=rpt-deck,figures-figs,Phase-phase
-        will rename rpt to deck, figures to figs, and Phase to phase.
+        For instance, the options -pairs=rpt-deck,Phase-phase,_test-
+        will rename rpt to deck and figures to figs, and remove _test.
         If given, these pairs will take precedence over the predefined rules.
 
     -space_to=-|_ (short form: -space, default: _)
@@ -82,7 +82,8 @@
 
 <pre><code>    perl fnamer.pl -dirs=.,../wow -pairs=fig-figs -nopause
     perl fnamer.pl -turn_off=yy_to_yyyy,custom_strings
-    perl fnamer.pl -dirs=all -nopause</code></pre>
+    perl fnamer.pl -dirs=all -nopause
+    perl fnamer.pl -pairs=_new-</code></pre>
 
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
@@ -96,7 +97,7 @@
     - Multiple runs of this program with the same on-the-fly string pairs can
       lead to duplicate renaming. For instance, if you have a file called
       &#39;fig.eps&#39; and run the program with the option -pairs=fig-figs
-      more than twice, the filename will eventually become &#39;figss.eps.&#39;.</code></pre>
+      more than twice, the filename will eventually become &#39;figss.eps&#39;.</code></pre>
 
 <h1 id="SEE-ALSO">SEE ALSO</h1>
 
@@ -104,7 +105,7 @@
 
 <h1 id="AUTHOR">AUTHOR</h1>
 
-<p>Jaewoong Jang &lt;jan9@korea.ac.kr&gt;</p>
+<p>Jaewoong Jang &lt;jangj@korea.ac.kr&gt;</p>
 
 <h1 id="COPYRIGHT">COPYRIGHT</h1>
 
